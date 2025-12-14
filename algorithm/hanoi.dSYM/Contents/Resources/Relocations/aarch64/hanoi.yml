@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     "/Users/roxkstar/Desktop/c 연습/hanoi"
+relocations:     []
+...
